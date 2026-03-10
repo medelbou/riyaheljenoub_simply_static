@@ -1,0 +1,5 @@
+# Ignore huge pack files and git history bloat
+.git/objects/pack/
+*.zip
+*.tar.gz
+*.log
